@@ -1,0 +1,6 @@
+{
+  "name": "INTERACTUP — The Future Is Interactive",
+  "description": "A reimagined digital flagship and opportunity ecosystem for INTERACTUP, created for the InteractUp Nexus National Hackathon.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
